@@ -1,0 +1,126 @@
+
+.header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--surface-border);
+  box-shadow: var(--shadow-nav);
+  display: flex;
+  height: var(--nav-height);
+  width: 100%;
+}
+
+.navInner {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: var(--container-dashboard);
+  padding: 0 calc(var(--spacing) * 2);
+  width: 100%;
+}
+
+.logo {
+  align-items: center;
+  display: flex;
+  gap: calc(var(--spacing) * 3);
+}
+
+.logo h2 {
+  color: var(--text-main);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-tight);
+  margin: 0;
+}
+
+.right {
+  align-items: center;
+  display: flex;
+  gap: calc(var(--spacing) * 4);
+}
+
+.message,
+.writeLink {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.3;
+  margin: 0;
+  text-align: right;
+}
+
+.message strong,
+.writeLink:hover {
+  color: var(--text-main);
+  display: block;
+  font-size: var(--text-13);
+  font-weight: var(--font-weight-bold);
+}
+
+.signoutBtn {
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-slate-700);
+  cursor: pointer;
+  display: flex;
+  font-size: var(--text-13);
+  font-weight: var(--font-weight-medium);
+  gap: calc(var(--spacing) * 1.75);
+  padding: calc(var(--spacing) * 1.5) calc(var(--spacing) * 3.25);
+  transition: var(--default-transition-duration) var(--default-transition-timing-function);
+}
+
+.signoutBtn:hover {
+  background: var(--color-slate-50);
+  border-color: var(--surface-border-hover);
+}
+
+@media (max-width: 768px) {
+  .navInner {
+    padding: 0 var(--spacing);
+  }
+
+  .logo h2 {
+    font-size: var(--text-xl);
+  }
+
+  .message {
+    display: none;
+  }
+
+  .right {
+    gap: calc(var(--spacing) * 2);
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    height: auto;
+    padding: var(--spacing) 0;
+  }
+
+  .navInner {
+    flex-direction: column;
+    gap: var(--spacing);
+  }
+
+  .logo {
+    gap: var(--spacing);
+  }
+
+  .right {
+    gap: var(--spacing);
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .signoutBtn {
+    font-size: var(--text-xs);
+    padding: calc(var(--spacing) * 1) calc(var(--spacing) * 2);
+  }
+
+  .writeLink {
+    font-size: var(--text-xs);
+  }
+}

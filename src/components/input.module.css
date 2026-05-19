@@ -1,0 +1,49 @@
+.formPart {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.labelWrapper {
+  align-items: center;
+  color: var(--color-slate-700);
+  display: flex;
+  gap: calc(var(--spacing) * 1.5);
+  margin-bottom: calc(var(--spacing) * 2);
+}
+
+.labelIcon {
+  flex-shrink: 0;
+  height: var(--text-sm);
+  width: var(--text-sm);
+}
+
+.label {
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1;
+}
+
+.input {
+  background: var(--surface);
+  border: 1.5px solid var(--surface-border);
+  border-radius: var(--radius-md);
+  box-sizing: border-box;
+  color: var(--text-input);
+  font-size: var(--text-sm);
+  outline: none;
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
+  transition: var(--default-transition-duration) var(--default-transition-timing-function);
+  width: 100%;
+}
+
+.input::placeholder {
+  color: var(--text-faint);
+  font-size: var(--text-sm);
+}
+
+.input:focus {
+  background: var(--color-blue-50);
+  border-color: var(--border);
+  box-shadow: var(--focus-ring);
+}
